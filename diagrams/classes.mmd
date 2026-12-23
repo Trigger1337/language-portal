@@ -1,0 +1,69 @@
+classDiagram
+ class Client {
+   +int id
+   +string fullName
+   +string phone
+   +string email
+ }
+ class Application {
+   +int id
+   +date createdAt
+   +bool consent
+   +string status
+   +submit()
+ }
+ class Course {
+   +string id
+   +string title
+   +decimal basePrice
+ }
+ class Manager {
+   +int id
+   +string fullName
+   +contactClient()
+   +enroll()
+   +sendNotification()
+ }
+ class Payment {
+   +int id
+   +decimal amount
+   +string document
+   +date paidAt
+   +verify()
+ }
+ class Enrollment {
+   +int id
+   +date enrolledAt
+   +string status
+ }
+ class Group {
+   +int id
+   +string schedule
+   +int capacity
+ }
+ class Lesson {
+   +int id
+   +datetime startsAt
+   +string status
+ }
+ class Certificate {
+   +int id
+   +date issuedAt
+ }
+ class Notification {
+   +int id
+   +string message
+   +datetime sentAt
+ }
+ Client "1" -- "0..*" Application
+ Course "1" -- "0..*" Application
+ Manager "0..1" -- "0..*" Application
+ Application "1" -- "0..1" Payment
+ Application "1" -- "0..1" Enrollment
+ Manager "1" -- "0..*" Enrollment
+ Course "1" -- "0..*" Group
+ Group "1" -- "0..*" Enrollment
+ Group "1" -- "0..*" Lesson
+ Enrollment "1" -- "0..1" Certificate
+ Lesson "1" -- "0..*" Notification
+ Client "1" -- "0..*" Notification
