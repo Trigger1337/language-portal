@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Запись – Языковой портал</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header>
+<div class="wrap nav">
+<a href="/" class="logo">Языковой портал</a>
+<nav aria-label="Навигация">
+<a href="/">Главная</a>
+<a href="courses.html">Курсы</a>
+<a href="signup.html" aria-current="page" class="btn">Записаться</a></nav>
+</div>
+</header>
+<main id="main" class="wrap page">
+<h1>Запись на бесплатный урок</h1>
+<p class="lead">Оставьте контактные данные и выберите язык.</p>
+<section class="form-layout"><aside>
+<h2>Что дальше?</h2>
+<p>1. Выберите курс и отправьте заявку.</p>
+<p>2. Менеджер уточнит детали по телефону.</p>
+<p>3. Приходите на пробное занятие.</p></aside>
+<form id="signup" novalidate>
+<div class="field">
+<label for="full_name">ФИО *</label>
+<input id="full_name" name="full_name" required autocomplete="name" maxlength="160" placeholder="Иванов Иван Иванович" aria-describedby="full_name-error">
+<p class="err" id="full_name-error"></p>
+</div>
+<div class="field">
+<label for="phone">Телефон *</label>
+<input id="phone" name="phone" required type="tel" autocomplete="tel" maxlength="17" placeholder="+7(999)-123-45-67" aria-describedby="phone-error">
+<p class="err" id="phone-error"></p>
+</div>
+<div class="field">
+<label for="email">Электронная почта *</label>
+<input id="email" name="email" required type="email" autocomplete="email" maxlength="254" placeholder="mail@example.com" aria-describedby="email-error">
+<p class="err" id="email-error"></p>
+</div>
+<div class="field">
+<label for="course">Курс *</label>
+<select id="course" name="course" required aria-describedby="course-error">
+<option value="">Выберите курс</option>
+<option value="en">Английский язык</option>
+<option value="fr">Французский язык</option>
+<option value="de">Немецкий язык</option></select>
+<p class="err" id="course-error"></p>
+</div>
+<label class="consent">
+<input type="checkbox" id="consent" name="consent" required aria-describedby="consent-error"><span>Согласен на обработку персональных данных для записи на урок *</span></label>
+<p class="err" id="consent-error"></p>
+<button class="btn full" type="submit">Записаться</button>
+<p class="status" id="status" role="status"></p>
+</form>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<div><b>Языковой портал</b>
+</div>
+<div>
+<p>Адрес: г. Липецк, ул. Учебная, 1</p>
+<p>Телефон: +7(000)-000-00-00</p>
+<p>Email: info@language-portal.example</p>
+</div>
+</div>
+</footer>
+</body>
+</html>
